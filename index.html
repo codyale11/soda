@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soda Casa Tica | Comida casera costarricense en San José</title>
+<meta name="description" content="Casados, gallo pinto y almuerzos caseros en San José, Costa Rica. Ordene en línea y recoja o reciba a domicilio por WhatsApp.">
+<meta name="theme-color" content="#24462d">
+<meta property="og:title" content="Soda Casa Tica | Comida casera costarricense">
+<meta property="og:description" content="Ordene casados, desayunos y frescos naturales por WhatsApp.">
+<meta property="og:type" content="restaurant">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#menu">Saltar al menú</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#inicio" aria-label="Inicio"><span class="mark" aria-hidden="true">C</span><span data-t="name"></span></a>
+    <nav id="nav" aria-label="Principal">
+      <a href="#hoy">Hoy</a><a href="#menu">Menú</a><a href="#nosotros">Nosotros</a><a href="#visitenos">Visítenos</a><a href="#contacto">Contacto</a>
+    </nav>
+    <button class="icon-btn" id="cartBtn" aria-label="Abrir pedido">Pedido <b id="count" aria-live="polite">0</b></button>
+    <button class="icon-btn burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menú de navegación"><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="status" id="status"></p>
+        <h1>Lo que cocinaba la abuela, listo para su mesa</h1>
+        <p class="lead">Casados, gallo pinto y frescos naturales hechos cada mañana. Ordene en línea y recójalo, o pida que se lo llevemos.</p>
+        <div class="cta">
+          <a class="btn" href="#menu">Ordenar ahora</a>
+          <a class="btn btn-ghost" href="#hoy">Ver platillo del día</a>
+        </div>
+      </div>
+      <div class="arch" id="heroImg"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="hoy" aria-labelledby="hoyT">
+    <div class="wrap">
+      <h2 id="hoyT">Hoy en la cocina</h2>
+      <div class="today">
+        <article class="daily" id="daily"></article>
+        <div class="promos" id="promos"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="menu" aria-labelledby="menuT">
+    <div class="wrap">
+      <h2 id="menuT">Nuestro menú</h2>
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
+      <div class="grid" id="grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="nosotros" aria-labelledby="nosT">
+    <div class="wrap about">
+      <div class="arch arch-b" id="aboutImg"></div>
+      <div>
+        <h2 id="nosT">Una soda de barrio, con receta de familia</h2>
+        <div id="aboutText"></div>
+        <ul class="stats" id="stats"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="visitenos" aria-labelledby="visT">
+    <div class="wrap visit">
+      <div>
+        <h2 id="visT">Visítenos</h2>
+        <h3>Horario de atención</h3>
+        <dl class="hours" id="hours"></dl>
+        <h3>Dirección</h3>
+        <p id="address"></p>
+        <a class="btn btn-sm" id="dirLink" target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+      <iframe id="map" title="Mapa de la ubicación de la soda" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <section class="sec" id="contacto" aria-labelledby="conT">
+    <div class="wrap contact">
+      <h2 id="conT">¿Tiene un evento o pedido grande?</h2>
+      <p class="lead">Escríbanos y le cotizamos bocas, almuerzos para oficina y fiestas.</p>
+      <div class="cta"><a class="btn" id="waContact" target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-ghost-dark" id="mail"></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><strong data-t="name"></strong><p data-t="slogan"></p></div>
+    <p><a id="tel"></a><br><span data-t="address"></span></p>
+    <ul class="social" id="social"></ul>
+  </div>
+  <p class="legal wrap">© <span id="year"></span> <span data-t="name"></span>. Datos de ejemplo, reemplácelos en script.js.</p>
+</footer>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11 19.9L3 29l6.3-1.9A13 13 0 1 0 16 3Zm0 23.7a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.7 1.1 1.2-3.6-.3-.4A10.6 10.6 0 1 1 16 26.700Zm5.800-7.900c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.2-.7 0a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700 6.400 6.400 0 0 0 1.400 3.400c.2.200 2.700 4.100 6.600 5.700 2.400 1 3.300 1.100 4.500.9a3.800 3.800 0 0 0 2.500-1.800 3 3 0 0 0 .2-1.800c-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+<button class="cartbar" id="cartbar" hidden></button>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerT" inert>
+  <header><h2 id="drawerT">Su pedido</h2><button class="icon-btn" id="closeCart" aria-label="Cerrar pedido">Cerrar</button></header>
+  <div class="drawer-body">
+    <ul class="lines" id="lines"></ul>
+    <p class="empty" id="empty">Aún no ha agregado nada. Elija algo del menú.</p>
+    <form id="order" novalidate>
+      <fieldset class="mode">
+        <legend>¿Cómo lo quiere?</legend>
+        <label><input type="radio" name="mode" value="recoger" checked><span>Recoger</span></label>
+        <label><input type="radio" name="mode" value="entrega"><span>Entrega</span></label>
+      </fieldset>
+      <label class="field">Nombre<input name="name" required autocomplete="name"></label>
+      <label class="field" id="addrField" hidden>Dirección de entrega<textarea name="addr" rows="2" autocomplete="street-address"></textarea></label>
+      <label class="field">Notas (opcional)<input name="notes" placeholder="Sin cebolla, con poco picante…"></label>
+      <dl class="totals" id="totals"></dl>
+      <button class="btn btn-wa" type="submit" id="send">Enviar pedido por WhatsApp</button>
+    </form>
+  </div>
+</aside>
+</body>
+</html>
